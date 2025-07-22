@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:github.com)",
+      "Bash(composer validate:*)",
+      "Bash(php:*)",
+      "Bash(composer:*)",
+      "Bash(ls:*)",
+      "Bash(/opt/homebrew/bin/composer dump-autoload --optimize)",
+      "Bash(grep:*)"
+    ],
+    "deny": []
+  }
+}
