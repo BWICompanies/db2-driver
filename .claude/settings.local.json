@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:github.com)",
+      "Bash(composer validate:*)",
+      "Bash(php:*)"
+    ],
+    "deny": []
+  }
+}
